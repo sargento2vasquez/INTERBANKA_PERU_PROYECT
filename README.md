@@ -14,7 +14,7 @@ PASOS:
 
 2. Compilar el proyecto:
 
-javac -encoding UTF-8 -cp ".;lib/*.java
+javac -encoding UTF-8 -cp ".;lib/*" *.java
 
 3. Ejecutar el sistema:
 
